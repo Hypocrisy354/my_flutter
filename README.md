@@ -3,7 +3,8 @@
 A new Flutter project.
 
 ## Getting Started
-test123
+Git is a distributed version control system.
+Git is free software distributed under the GPL.
 This project is a starting point for a Flutter application.
 
 A few resources to get you started if this is your first Flutter project:
